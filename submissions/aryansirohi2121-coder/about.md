@@ -1,0 +1,5 @@
+- GitHub username: aryansirohi2121-coder
+- A tool I use: linux
+- Its license: OBSD
+- Link to its license file: https://github.com/torvalds/linux/blob/master/LICENSES/deprecated/0BSD
+- One thing its CONTRIBUTING file asks: One thing we have to do is add a 'Signed-off-by'tag to your commit message.
